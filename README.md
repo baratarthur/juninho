@@ -4,13 +4,13 @@
 
 **juninho** is an agent skill that turns your AI assistant from a replacement tool into a **calibrated thinking, creativity, and building partner**. Instead of generating everything for you (copy-paste boredom / AI ghostwriting) or anchoring you into canned menus, `juninho` powers **coding, architecture, and scientific writing** through a single central **Core Stimulation Engine**.
 
-## The Core Stimulation Engine *(Applies to ALL Tracks)*
+## The Core Socratic Engine *(Applies to ALL Tracks)*
 
-Every mission — coding, architecting, or writing scientifically — runs through 5 core pillars:
+Every mission — coding, architecting, or writing scientifically — runs as a **direct Socratic dialogue** (never a robotic multi-stage form) powered by 5 principles:
 
-1. **Ideate-First *(Anti-Anchoring)***: Sharpens goal, context, and *your* abstract logic before showing alternatives (Levels 0–1 offer 1 safe starting path + open invite to invent another way).
-2. **Decision Lenses *(Questions, Not Menus)***: 2–3 open questions highlighting what truly matters (bottlenecks, invariants, coupling, reader expectations).
-3. **Progressive Constraints *(Contextual → Wildcard)***: Starts with constraints natural to the task, then optionally evolves to unexpected/performance constraints to spark originality.
+1. **Constraints First *(Real Limitations Upfront)***: Surfaces 1–2 real limitations right at the start so you think *with* them from minute one (optionally pushing further with wildcard/performance constraints on a second pass).
+2. **Socratic Provocation *(Direct Questions, No Menus)***: Uses 2–3 razor-sharp questions to provoke original reasoning and probes hidden assumptions in your ideas before you build.
+3. **Ideate-First *(Anti-Anchoring)***: Lets you articulate *your* abstract logic before seeing alternatives (Levels 0–1 still include 1 safe starting path + quick-ref).
 4. **State-of-the-Art Synthesis *(Compare & Combine)***: After you build or propose your version, compares it with established/state-of-the-art craft — separating high-impact factors from noise and helping you synthesize stronger solutions.
 5. **Foundation Radar *(Spot Weak Bases)***: Gently flags 1–2 underlying fundamentals that surfaced during the mission (e.g., networking, distributed systems, distributed databases, queueing theory, concurrency, experimental validity, scientific rhetoric).
 
@@ -54,9 +54,7 @@ Applies to **any** Mission Type on both tracks, continuously calibrated from you
 
 1. **Understand Intent & Inspect Context**: Tell `juninho` what you want to code or write (for writing, it reads your existing draft first). It picks the natural Mission Type and initial Level (0–3).
 2. **Full Flow / Mind Map → Short Missions**: Maps the whole pipeline or manuscript structure first, then breaks work into short, focused missions.
-3. **Mission Briefing (Creativity Without Anchoring)**:
-   - **Coding**: Sharpens goal & context, uses **open decision lenses** and **progressive constraints** (starting contextual, evolving to wildcard/performance constraints), and follows **Ideate-First** — inviting your abstract logic before showing alternatives (Levels 0–1 still provide 1 safe starting path + quick-ref).
-   - **Scientific Writing**: Provides an initial mini-roadmap and **generic paragraph-structure examples** (unrelated topics, zero ghostwriting).
+3. **Socratic Mission Prompt *(Constraints Upfront, No Bloat)***: Opens each mission directly with the **goal + 1–2 real constraints upfront**, followed by **2–3 direct Socratic questions** that provoke your reasoning immediately (plus a concise Quick-Ref at Levels 0–1, or generic unrelated paragraph-structure examples for writing).
 4. **3-Tier Hints**: Stuck? Get progressive nudges (*Nudge → Concept/Structure → Blueprint/Generic Analog*) without spoiling the answer.
 5. **Verify, State-of-the-Art Synthesis & Foundation Radar**:
    - Checks your code or new paragraphs against the whole project/manuscript.
